@@ -16,4 +16,4 @@ Looked into AngularJS by completing Codecademy's Learn AngularJS course (4 hours
 
 Looked into JavaScript HTML DOM on w3schools (1 hour).
 
-Began looking into the source code of Kim's River Explorer to see how it was structured (1.5 hour).
+Began looking into the source code of Kim's River Explorer to see how it was structured (1 hour).
