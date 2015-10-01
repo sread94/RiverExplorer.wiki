@@ -20,6 +20,6 @@ Looked into JavaScript on w3schools (2 hours)
 
 Watched a JavaScript OO Guide: https://www.youtube.com/watch?v=PMfcsYzj-9M (30 minutes)
 
-Watched a JavaScript Events Guide: https://www.youtube.com/watch?v=6wEqQvvcwyc (30 minutes)
+Watched a JavaScript Events Tutorial: https://www.youtube.com/watch?v=6wEqQvvcwyc (30 minutes)
 
 Began looking into the source code of Kim's River Explorer to see how it was structured (1 hour).
