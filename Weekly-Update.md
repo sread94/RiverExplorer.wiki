@@ -12,6 +12,8 @@ Read (1 hour)
 * Problem Formulation section of "Rounded Dynamic Programming for Tree-Structured Stochastic Network Design"
 * Evaluating a Fixed Policy Using Divide and Conquer section of "Stochastic Network Design in Bidirected Trees"
 
-Looked into AngularJS by completing Codecademy's Learn AngularJS course. (4 hours).
+Looked into AngularJS by completing Codecademy's Learn AngularJS course (4 hours).
 
-Began looking into the source code of Kim's River Explorer to see how it was structured (1 hour).
+Looked into JavaScript HTML DOM on w3schools (1 hour).
+
+Began looking into the source code of Kim's River Explorer to see how it was structured (1.5 hour).
