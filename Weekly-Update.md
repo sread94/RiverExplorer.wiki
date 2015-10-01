@@ -18,6 +18,6 @@ Looked into JavaScript on w3schools (2 hours)
 * HTML DOM 
 * Parts of the tutorial
 
-Watched a helpful JavaScript Guide: https://www.youtube.com/watch?v=PMfcsYzj-9M
+Watched a helpful JavaScript Guide: https://www.youtube.com/watch?v=PMfcsYzj-9M (30 minutes)
 
 Began looking into the source code of Kim's River Explorer to see how it was structured (1 hour).
