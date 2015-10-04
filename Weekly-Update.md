@@ -27,6 +27,6 @@ Began looking into the source code of Kim's River Explorer to see how it was str
 Week 3: 10/1/2015 to 10/7/2015
 
 Working on writing an application that displays a bidirectional tree from JSON input:
-* Began the application and can see all nodes with their value displayed. Also have edges connecting every node, but the edges do not show the direction yet. (2.5 hours, 10/3/2015)
+* Began the application and can see all nodes with their value displayed. Also have edges connecting every node, but the edges do not show the direction yet. The edge probability values also do not look great at this point (they are not lined up). The validity of the tree is checked. With very basic testing this seems to be catching any issues, but I will continue to come up with more invalid tree examples. (5 hours, 10/3/2015)
 
 ![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_10_3_2015.PNG)
