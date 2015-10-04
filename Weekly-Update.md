@@ -29,4 +29,4 @@ Week 3: 10/1/2015 to 10/7/2015
 Working on writing an application that displays a bidirectional tree from JSON input:
 * Began the application and can see all nodes with their value displayed. Also have edges connecting every node, but the edges do not show the direction yet. (2.5 hours, 10/3/2015)
 
-
+![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_10_3_2015.PNG)
