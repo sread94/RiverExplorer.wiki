@@ -23,3 +23,10 @@ Watched a JavaScript OO Guide: https://www.youtube.com/watch?v=PMfcsYzj-9M (30 m
 Watched a JavaScript Events Tutorial: https://www.youtube.com/watch?v=6wEqQvvcwyc (30 minutes)
 
 Began looking into the source code of Kim's River Explorer to see how it was structured (1 hour).
+
+Week 3: 10/1/2015 to 10/7/2015
+
+Working on writing an application that displays a bidirectional tree from JSON input:
+* Began the application and can see all nodes with their value displayed. Also have edges connecting every node, but the edges do not show the direction yet. (2.5 hours, 10/3/2015)
+
+
