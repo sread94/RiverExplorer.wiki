@@ -30,3 +30,6 @@ Working on writing an application that displays a bidirectional tree from JSON i
 * Began the application and can see all nodes with their value displayed. Also have edges connecting every node, but the edges do not show the direction yet. The edge probability values also do not look great at this point (they are not lined up). The validity of the tree is checked. With very basic testing this seems to be catching any issues, but I will continue to come up with more invalid tree examples. (5 hours, 10/3/2015)
 
 ![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_10_3_2015.PNG)
+
+* Updated the application to more thoroughly check the tree. Created 8 invalid trees to make sure the various checks work. Also created 4 valid trees. (2 hours, 10/7/2015)
+* Began working on the value calculations. Wrote functions to calculate the alpha and beta values, given the nodes i and j. We should take a look at these during our next meeting. I'm not sure how to go about doing the last calculation. (2 hours, 10/7/2015)
