@@ -34,3 +34,10 @@ Working on writing an application that displays a bidirectional tree from JSON i
 * Updated the application to more thoroughly check the tree. Created 8 invalid trees to make sure the various checks work. Also created 4 valid trees. (2 hours, 10/7/2015)
 * Began working on the value calculations. Wrote functions to calculate the alpha and beta values, given the nodes i and j. We should take a look at these during our next meeting. I'm not sure how to go about doing the last calculation. (2 hours, 10/7/2015)
 * Tried to fix the edge probabilities by making them clickable. Currently it is not that accurate. (1.5 hours, 10/7/2015)
+
+Week 4: 10/8/2015 to 10/14/2015
+
+Working to calculating the alpha, beta, and gamma values for the network
+*Changed the alpha and beta algorithms to be dynamic (2 hours)
+*Made a first attempt at writing the gamma calculation (1 hour)
+*Added labels to the nodes (can be strings or numbers). Refactored the code to add node ids (0 through numNodes -1) to allow for indexing during the dynamic algorithms. (2 hours)
