@@ -38,6 +38,6 @@ Working on writing an application that displays a bidirectional tree from JSON i
 Week 4: 10/8/2015 to 10/14/2015
 
 Working to calculating the alpha, beta, and gamma values for the network
-*Changed the alpha and beta algorithms to be dynamic (2 hours)
-*Made a first attempt at writing the gamma calculation (1 hour)
-*Added labels to the nodes (can be strings or numbers). Refactored the code to add node ids (0 through numNodes -1) to allow for indexing during the dynamic algorithms. (2 hours)
+* Changed the alpha and beta algorithms to be dynamic (2 hours)
+* Made a first attempt at writing the gamma calculation (1 hour)
+* Added labels to the nodes (can be strings or numbers). Refactored the code to add node ids (0 through numNodes -1) to allow for indexing during the dynamic algorithms. (2 hours)
