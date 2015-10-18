@@ -35,9 +35,16 @@ Working on writing an application that displays a bidirectional tree from JSON i
 * Began working on the value calculations. Wrote functions to calculate the alpha and beta values, given the nodes i and j. We should take a look at these during our next meeting. I'm not sure how to go about doing the last calculation. (2 hours, 10/7/2015)
 * Tried to fix the edge probabilities by making them clickable. Currently it is not that accurate. (1.5 hours, 10/7/2015)
 
-Week 4: 10/8/2015 to 10/14/2015
+Week 4: 10/8/2015 to 10/14/2015 (Fall Break)
 
 Working to calculating the alpha, beta, and gamma values for the network
 * Changed the alpha and beta algorithms to be dynamic (2 hours)
 * Made a first attempt at writing the gamma calculation (1 hour)
 * Added labels to the nodes (can be strings or numbers). Refactored the code to add node ids (0 through numNodes -1) to allow for indexing during the dynamic algorithms. (2 hours)
+
+Week 5: 10/15/2015 to 10/21/2015
+
+Working on calculating the alpha, beta and gamma values to and from the root for a given network
+* Figured out an algorithm to calculate the alpha value to the parent and from the parent (2 hours, 10/15/2015)
+* Implemented the algorithms to calculate alphaToParent and alphaFromParent for each node (2 horus, 10/16/2015)
+* Adapted the alpha algorithms to calculate betaToParent and betaFromParent for each node. Also came up with an algorithm to find gammaToParent and gammaFromParent (4 hours, 10/17/2015)
