@@ -48,3 +48,4 @@ Working on calculating the alpha, beta and gamma values to and from the root for
 * Figured out an algorithm to calculate the alpha value to the parent and from the parent (2 hours, 10/15/2015)
 * Implemented the algorithms to calculate alphaToParent and alphaFromParent for each node (2 horus, 10/16/2015)
 * Adapted the alpha algorithms to calculate betaToParent and betaFromParent for each node. Also came up with an algorithm to find gammaToParent and gammaFromParent (4 hours, 10/17/2015)
+* Created an example tree and calculated the values by hand. Checked with the algorithm (2 hours, 10/19/2015)
