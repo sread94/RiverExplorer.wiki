@@ -51,3 +51,5 @@ Working on calculating the alpha, beta and gamma values to and from the root for
 * Created an example tree and calculated the values by hand. Checked with the algorithm. Also continued debugging. (2 hours, 10/19/2015)
 
 ![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_10_19_2015.PNG)
+
+* As I was working out the gamma values I found 2 parts that I have questions on. We can discuss them during our Thursday meeting.
