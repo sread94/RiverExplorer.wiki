@@ -63,3 +63,5 @@ Updated the alpha, beta and gamma "From Parent" calculations:
 * Updated alpha from parent to include all other children of the parent (3 hours, 10/25/2015)
 * Updated beta from parent to include all other children of the parent (1 hour, 10/26/2015)
 * Debugged gamma and checked with doing the calculations by hand (3.5 hours, 10/26/2015 to 10/27/2015)
+
+![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_10_27_2015.PNG)
