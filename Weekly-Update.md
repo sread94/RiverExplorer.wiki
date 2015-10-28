@@ -53,3 +53,13 @@ Working on calculating the alpha, beta and gamma values to and from the root for
 ![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_10_19_2015.PNG)
 
 * As I was working out the gamma values I found 2 parts that I have questions on. We can discuss them during our Thursday meeting.
+
+Week 6: 10/22/2015 to 10/28/2015
+
+Removed the alpha, beta and gamma "From Root" values and moved to the "From Parent" arrays
+* Refactored the code to remove the from root values so all from parent values are kept in 1 array (2.5 hours, 10/24/2015)
+
+Updated the alpha, beta and gamma "From Parent" calculations:
+* Updated alpha from parent to include all other children of the parent (3 hours, 10/25/2015)
+* Updated beta from parent to include all other children of the parent (1 hour, 10/26/2015)
+* Debugged gamma and checked with doing the calculations by hand (3.5 hours, 10/26/2015 to 10/27/2015)
