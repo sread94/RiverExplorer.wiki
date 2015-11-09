@@ -74,3 +74,13 @@ Week 8: 11/5/2015 to 11/11/2015
 Refactor to parent and from parent functions so they are not called inside a loop for alpha, beta, and gamma. (2 hours, 11/8/2015)
 * ____ToParent(tree, node, parent) can be given tree, root, and -1 and then all of the values will be calculated without looping.
 * ____FromParent(tree) takes the tree and then calls other functions that calculate the desired value from parent because we have to calculate the from parent values differently if the node is a direct child of the root or if the node is not a direct child.
+
+Test calculations with more complex examples (2 hours 11/9/2015):
+
+![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_3ChildrenOfNode.PNG)
+
+This tree tests the case when the descendant of the root has 3 or more children.
+
+![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_3ChildrenOfRoot.PNG)
+
+This tree tests the case when the root has 3 or more children.
