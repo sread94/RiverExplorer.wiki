@@ -65,3 +65,12 @@ Updated the alpha, beta and gamma "From Parent" calculations:
 * Debugged gamma and checked with doing the calculations by hand (3.5 hours, 10/26/2015 to 10/27/2015)
 
 ![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_10_27_2015.PNG)
+
+Week 7:  10/29/2015 to 11/4/2015
+* Midterms happened
+
+Week 8: 11/5/2015 to 11/11/2015
+
+Refactor to parent and from parent functions so they are not called inside a loop for alpha, beta, and gamma. (2 hours, 11/8/2015)
+* ____ToParent(tree, node, parent) can be given tree, root, and -1 and then all of the values will be calculated without looping.
+* ____FromParent(tree) takes the tree and then calls other functions that calculate the desired value from parent because we have to calculate the from parent values differently if the node is a direct child of the root or if the node is not a direct child.
