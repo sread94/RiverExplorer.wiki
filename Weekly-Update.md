@@ -84,3 +84,12 @@ This tree tests the case when the descendant of the root has 3 or more children.
 ![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_3ChildrenOfRoot.PNG)
 
 This tree tests the case when the root has 3 or more children.
+
+Add the total river value calculation (1 hour, 11/10/2015)
+* Added a final calculation to determine the total value of the river network
+* Tested that the same value is found for every pair of nodes
+
+![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_11_10_2015.PNG)
+
+Document algorithms using LaTex (3 hours)
+* Wrote up the introduction with an overview of the calculations and message passing (11/9/2015)
