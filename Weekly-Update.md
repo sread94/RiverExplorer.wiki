@@ -91,5 +91,5 @@ Add the total river value calculation (1 hour, 11/10/2015)
 
 ![](https://github.com/sread94/RiverExplorer/blob/master/TreeVisualization/TreeVisualization_11_10_2015.PNG)
 
-Document algorithms using LaTex (3 hours)
+Document algorithms using LaTex (5 hours)
 * Wrote up the introduction with an overview of the calculations and message passing (11/9/2015)
