@@ -93,3 +93,11 @@ Add the total river value calculation (1 hour, 11/10/2015)
 
 Document algorithms using LaTex (5 hours)
 * Wrote up the introduction with an overview of the calculations and message passing (11/9/2015)
+
+Week 9: 11/12/2015 to 11/18/2015
+
+Investigate the data (3 hours)
+* Look into the data sets
+* Compare to current data and think of ways to translate between the 2
+   * Transform data into our JSON format
+   * Translate the data to edge, barrier, and node objects then translate those to our node and tree objects.
