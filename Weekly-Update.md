@@ -96,14 +96,15 @@ Document algorithms using LaTex (5 hours)
 
 Week 9: 11/12/2015 to 11/18/2015
 
-Investigate the data (3.5 hours)
+Investigate the data (5.5 hours)
 * Look into the data sets
    * Edge and Barrier sets
    * There is a mention of nodes, but no data tables associated with them
    * There is a lot of data in the data sets that we are not currently keeping track of. How should we modify our objects to keep track of these properties? Do we need all of them? 
 * Compare to current data and think of ways to translate between the 2
    * Transform data into our JSON format
+      * Pseudocoded transformation
    * Translate the data to edge, barrier, and node objects then translate those to our node and tree objects.
 
-Document algorithms and Data (3.5 hours)
+Document algorithms and Data (4.5 hours)
 * Documented the data and began documenting the implementation of the algorithms. This was helpful to think through the current data setup.
