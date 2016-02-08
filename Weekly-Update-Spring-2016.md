@@ -7,4 +7,5 @@ Week 2 (2/2/16 - 2/8/16):
 * Wrote functions to handle updating barrier passage values. Users can update the values of any edges on the GUI using 3 text boxes and a submit button. (1.5 hours)
 * Updated the UI to display values (1.5 hours)
 * Calculated the flow into node values and flow out of node values. Also created the JSON representation of the network values. (2.5 hours)
+* Debugged LaTeX compiler and updated write-up (2 hours)
  
