@@ -27,4 +27,5 @@ Week 6 (3/1/16 - 3/7/16)
  * Nothing because of midterms and my show was this week
 
 Week 7 and Spring Break (3/8/16 - 3/21/16)
- * Updated the utility functions in the Tree class to be more efficient. Transformed the edge probability matrix to be indexed by the ids of the starting and ending node so the function getDirectedProbabilityByIds runs with constant time.
+ * Updated the utility functions in the Tree class to be more efficient. Transformed the edge probability matrix to be indexed by the ids of the starting and ending node so the function getDirectedProbabilityByIds runs with constant time (1 hour). Updated the getter functions to be constant time by updating the data structures used (1 hour).
+ * Updated Wiki and uploaded updated code
