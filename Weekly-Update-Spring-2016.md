@@ -8,4 +8,17 @@ Week 2 (2/2/16 - 2/8/16):
 * Updated the UI to display values (1.5 hours)
 * Calculated the flow into node values and flow out of node values. Also created the JSON representation of the network values. (2.5 hours)
 * Debugged LaTeX compiler and updated write-up (2 hours)
- 
+
+Weeks 3 and 4 (2/9/16 - 2/29/16)
+ * Wrote up flow in and flow out values
+ * Signed up for senior symposium
+ * Began senior symposium/CS lunch presentation
+ * Wrote up a short abstract for the CS lunch. Will expand this for senior symposium.
+ * Began profiling code
+ * Thought about optimizing the recalculation of the network value
+
+Week 5 (3/1/16 - 3/7/16)
+ * Nothing because of midterms and my show was this week
+
+Week 6 and Spring Break(3/8/16 - 3/21/16)
+ * Updated the utility functions in the Tree class to be more efficient. Transformed the edge probability matrix to be indexed by the ids of the starting and ending node so the function getDirectedProbabilityByIds runs with constant time.
