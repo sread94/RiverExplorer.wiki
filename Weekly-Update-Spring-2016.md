@@ -30,3 +30,4 @@ Week 7 and Spring Break (3/8/16 - 3/21/16)
  * Updated the utility functions in the Tree class to be more efficient. Transformed the edge probability matrix to be indexed by the ids of the starting and ending node so the function getDirectedProbabilityByIds runs with constant time (1 hour). Updated the getter functions to be constant time by updating the data structures used (1 hour).
  * Updated Wiki and uploaded updated code
  * Abstract and presentation for senior symposium (4 hours).
+ * Optimize recalculating total network value (3 hours).
