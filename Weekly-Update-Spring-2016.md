@@ -31,3 +31,10 @@ Week 7 and Spring Break (3/8/16 - 3/21/16)
  * Updated Wiki and uploaded updated code
  * Abstract and presentation for senior symposium (4 hours).
  * Optimize recalculating total network value (3 hours).
+
+Week 8 (3/22/16 - 3/28/16)
+ * Submitted senior symposium abstract
+ * Continued senior symposium presentation work (2.5 hours)
+ * Pseudocode/work through implementation details for optimizing calculations after updating barriers. (1 hour)
+ * Implemented calculating the total network value using the root and one child (4 hours)
+ * Began implementing code to find alpha, beta, and gamma values to update (2 hours)
