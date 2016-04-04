@@ -42,3 +42,4 @@ Week 8 (3/22/16 - 3/28/16)
 Week 9 (3/29/16 - 4/4/16)
  * Senior symposium presentation (1.5 hours)
  * Create simplified UI for senior symposium presentation (only show total network value, remove habitat value labels, update how barrier passage values are displayed, and create new example network) (4 hours)
+ * Optimization improved runtime by about 70ms
