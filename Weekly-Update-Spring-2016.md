@@ -38,3 +38,7 @@ Week 8 (3/22/16 - 3/28/16)
  * Pseudocode/work through implementation details for optimizing calculations after updating barriers. (1 hour)
  * Implemented calculating the total network value using the root and one child (4 hours)
  * Began implementing code to find alpha, beta, and gamma values to update (1 hours)
+
+Week 9 (3/29/16 - 4/4/16)
+ * Senior symposium presentation (1.5 hours)
+ * Create simplified UI for senior symposium presentation (only show total network value, remove habitat value labels, update how barrier passage values are displayed, and create new example network) (4 hours)
